@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Code</title>
+  <style>
+.container {
+  text-align: center;
+  padding: 2rem;
+}
+
+h1 {
+  color: #00d4aa;
+  font-size: 2.5rem;
+  margin-bottom: 1rem;
+}
+
+p {
+  color: #666;
+  margin-bottom: 2rem;
+}
+
+.btn {
+  background: linear-gradient(135deg, #00d4aa, #00a8cc);
+  color: white;
+  border: none;
+  padding: 12px 24px;
+  border-radius: 8px;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 20px rgba(0, 212, 170, 0.4);
+}
+  </style>
+</head>
+<body>
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Martins Advocacia - Defendendo seus Direitos</title>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { font-family: 'Roboto', sans-serif; line-height: 1.6; color: #333; }
+        header { position: fixed; top: 0; width: 100%; background: rgba(0,0,0,0.9); z-index: 1000; padding: 1rem 0; }
+        nav { display: flex; justify-content: space-between; align-items: center; max-width: 1200px; margin: 0 auto; padding: 0 2rem; }
+        .logo { color: #ffd700; font-size: 1.8rem; font-weight: 700; text-decoration: none; }
+        .nav-links { display: flex; list-style: none; gap: 2rem; }
+        .nav-links a { color: white; text-decoration: none; transition: color 0.3s; }
+        .nav-links a:hover { color: #ffd700; }
+        .whatsapp-btn { background: #25D366; color: white; padding: 0.8rem 1.5rem; border-radius: 25px; text-decoration: none; font-weight: bold; }
+        .hero { background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), url('https://via.placeholder.com/1920x800/2c3e50/ffffff?text=Advocacia') center/cover; height: 100vh; display: flex; flex-direction: column; justify-content: center; align-items: center; text-align: center; color: white; padding: 0 2rem; }
+        .hero h1 { font-size: 3.5rem; margin-bottom: 1rem; }
+        .hero p { font-size: 1.3rem; margin-bottom: 2rem; }
+        .cta-btn { background: #ffd700; color: #333; padding: 1rem 2.5rem; border-radius: 50px; font-size: 1.2rem; font-weight: bold; text-decoration: none; transition: transform 0.3s; }
+        .cta-btn:hover { transform: scale(1.05); }
+        section { padding: 5rem 2rem; max-width: 1200px; margin: 0 auto; }
+        h2 { text-align: center; font-size: 2.5rem; margin-bottom: 3rem; color: #2c3e50; }
+        .about { display: grid; grid-template-columns: 1fr 2fr; gap: 3rem; align-items: center; }
+        .about-img { background: url('https://via.placeholder.com/500x600/34495e/ffffff?text=Advogado') center/cover; height: 400px; border-radius: 10px; }
+        .services { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 2rem; }
+        .service-card { background: white; padding: 2rem; border-radius: 10px; box-shadow: 0 10px 30px rgba(0,0,0,0.1); text-align: center; transition: transform 0.3s; }
+        .service-card:hover { transform: translateY(-10px); }
+        .service-card i { font-size: 3rem; color: #ffd700; margin-bottom: 1rem; }
+        .testimonials { background: #f8f9fa; }
+        .testimonial-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 2rem; }
+        .testimonial { background: white; padding: 2rem; border-radius: 10px; box-shadow: 0 5px 20px rgba(0,0,0,0.1); position: relative; }
+        .testimonial::before { content: '"'; font-size: 4rem; color: #ffd700; position: absolute; top: -10px; left: 20px; }
+        .contact { display: grid; grid-template-columns: 1fr 1fr; gap: 3rem; }
+        form { display: flex; flex-direction: column; gap: 1rem; }
+        input, textarea { padding: 1rem; border: 1px solid #ddd; border-radius: 5px; font-family: inherit; }
+        button { background: #2c3e50; color: white; padding: 1rem; border: none; border-radius: 5px; font-size: 1.1rem; cursor: pointer; transition: background 0.3s; }
+        button:hover { background: #34495e; }
+        footer { background: #2c3e50; color: white; text-align: center; padding: 2rem; }
+        @media (max-width: 768px) { .nav-links { display: none; } .hero h1 { font-size: 2.5rem; } .about, .contact { grid-template-columns: 1fr; } }
+    </style>
+</head>
+<body>
+    <header>
+        <nav>
+            <a href="#" class="logo">Martins Advocacia</a>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#sobre">Sobre</a></li>
+                <li><a href="#servicos">Serviços</a></li>
+                <li><a href="#contato">Contato</a></li>
+            </ul>
+            <a href="https://wa.me/5511999999999" class="whatsapp-btn"><i class="fab fa-whatsapp"></i> WhatsApp</a>
+        </nav>
+    </header>
+
+    <section id="home" class="hero">
+        <h1>Defendendo seus Direitos com Excelência</h1>
+        <p>Advocacia especializada em Direito Civil, Trabalhista e Criminal. Agende sua consulta gratuita agora.</p>
+        <a href="#contato" class="cta-btn">Agendar Consulta</a>
+    </section>
+
+    <section id="sobre" class="about">
+        <div class="about-img"></div>
+        <div>
+            <h2>Sobre Nós</h2>
+            <p>Com mais de 15 anos de experiência, a Martins Advocacia defende os direitos de seus clientes com dedicação e expertise. Atuamos com ética e resultados comprovados em todo o Brasil.</p>
+            <a href="#contato" class="cta-btn">Saiba Mais</a>
+        </div>
+    </section>
+
+    <section id="servicos" class="services">
+        <h2>Áreas de Atuação</h2>
+        <div class="service-card">
+            <i class="fas fa-balance-scale"></i>
+            <h3>Direito Civil</h3>
+            <p>Contratos, família, sucessões e indenizações.</p>
+        </div>
+        <div class="service-card">
+            <i class="fas fa-briefcase"></i>
+            <h3>Direito Trabalhista</h3>
+            <p>Reclamações, defesa patronal e negociações.</p>
+        </div>
+        <div class="service-card">
+            <i class="fas fa-gavel"></i>
+            <h3>Direito Criminal</h3>
+            <p>Defesa em processos penais e habeas corpus.</p>
+        </div>
+    </section>
+
+    <section id="depoimentos" class="testimonials">
+        <h2>O que dizem nossos clientes</h2>
+        <div class="testimonial-grid">
+            <div class="testimonial">
+                <p>Profissionalismo impecável! Resolveram meu caso em tempo recorde.</p>
+                <strong>- João Silva</strong>
+            </div>
+            <div class="testimonial">
+                <p>Equipe dedicada e resultados acima das expectativas.</p>
+                <strong>- Maria Oliveira</strong>
+            </div>
+            <div class="testimonial">
+                <p>Recomendo! Atendimento humanizado e expertise técnica.</p>
+                <strong>- Carlos Santos</strong>
+            </div>
+        </div>
+    </section>
+
+    <section id="contato" class="contact">
+        <h2>Entre em Contato</h2>
+        <form>
+            <input type="text" placeholder="Seu Nome" required>
+            <input type="email" placeholder="Seu Email" required>
+            <input type="tel" placeholder="Seu Telefone" required>
+            <textarea placeholder="Sua Mensagem" rows="5" required></textarea>
+            <button type="submit">Enviar Mensagem</button>
+        </form>
+        <div>
+            <p><i class="fas fa-map-marker-alt"></i> Rua Exemplo, 123 - São Paulo, SP</p>
+            <p><i class="fas fa-phone"></i> (11) 99999-9999</p>
+            <p><i class="fas fa-envelope"></i> contato@martinsadvocacia.com.br</p>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2025 Martins Advocacia. Todos os direitos reservados. | <a href="#privacidade">Política de Privacidade</a></p>
+    </footer>
+
+    <script>
+        // Menu mobile toggle (simplificado)
+        document.querySelector('.logo').addEventListener('click', () => {
+            document.querySelector('.nav-links').classList.toggle('active');
+        });
+    </script>
+</body>
+</html>
+</body>
+</html>
